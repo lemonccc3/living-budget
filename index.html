@@ -246,6 +246,66 @@ input::placeholder{color:#a18da0}
 @keyframes bunnyIdle{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
 @media(prefers-reduced-motion:reduce){.bunny-character{animation:none}}
 @media(max-width:380px){.bunny-float{right:10px;bottom:calc(12px + env(safe-area-inset-bottom))}.bunny-character{width:76px;height:92px;min-width:76px}}
+
+/* 粉白新主題：保留像素元素與原有功能 */
+:root{
+  color:#765d69;background:#fff;
+  --pink:#f8dce8;--deep:#d88eae;--gold:#e8c66f;--cream:#fff;
+  --line:#f1d5e1;--green:#43866a;--red:#c66b83;
+}
+body{
+  color:#765d69;background-color:#fff;
+  background-image:radial-gradient(#f8e7ee 1px,transparent 1px);
+  background-size:18px 18px;
+}
+.card,.magic-welcome,.bunny-companion{
+  background:#fff;border-color:#efc5d6;
+  box-shadow:3px 3px 0 #f7e1e9,6px 6px 0 #fff4f7;
+}
+.card::before,.card::after{color:#e6b8ca;text-shadow:1px 1px #fff}
+h1,h2,.big,.banner-title,.welcome-copy strong,.status-copy strong{
+  color:#bd7896;text-shadow:none;
+}
+h2{border-bottom-color:#f3dce5}
+.stat,.daily,.magic-status{
+  background:#fff7fa;border-color:#f0d1de;box-shadow:2px 2px 0 #fae9ef;
+}
+.stat:nth-child(2n){background:#fff;border-color:#f0dbe4}
+.daily{background:#fffafd;border-color:#e8bfd0}
+.daily strong{color:#bd7896;text-shadow:none}
+button{
+  color:#95677b;background:#fff5f8;border-color:#e8b9cb;
+  box-shadow:2px 2px 0 #f3dce5;
+}
+.primary{background:#e9a9c2;border-color:#d88eae;color:#fff;box-shadow:3px 3px 0 #e7bfd0}
+input{color:#765d69;background:#fff;border-color:#efd0dd}
+label,.muted,.welcome-copy>span:last-child,.status-copy small{color:#9a8290}
+.day.sel{background:#fbe5ed;border-color:#df9fb9;box-shadow:2px 2px 0 #f3dce5}
+.day.today{outline-color:#e4c276}
+.record{border-bottom-color:#f1dce5}
+.tag{background:#fff2f7;border-color:#f0d5e0}
+.incomeTag{background:#e8f5ed;border-color:#b9ddc7;color:#397557}
+.expenseTag{background:#fff0f3;border-color:#efc6d1;color:#b65370}
+.pixel-banner{background:#fff;border-color:#efc5d6;box-shadow:3px 3px 0 #f7e1e9,6px 6px 0 #fff4f7}
+.pixel-banner .banner-title{color:#bd7896;text-shadow:none}
+.pixel-banner .banner-sub{color:#a58c98}
+.magic-nav a{background:#fff;color:#95677b;border-color:#efc5d6;box-shadow:2px 2px 0 #f7e1e9}
+.status-medal{background:#fff3f7;border-color:#e2aec4;color:#d18eaa;box-shadow:0 0 0 3px #faeaf0}
+.xp-track{border-color:#d9a7bb;background:#fff}
+.xp-track span{background:linear-gradient(90deg,#f0bfd2,#f8dce8)}
+.welcome-hat{color:#d88eae;text-shadow:2px 2px #fae8ef}
+.bunny-stage{background:#fff7fa;border-color:#efd0dd}
+.bunny-chat p,.bunny-dialog .quote-original{background:#fff5f8;border-color:#f0d5e0}
+.bunny-dialog{background:#fff;border-color:#e4b4c8;box-shadow:3px 3px 0 #f5e0e8,0 6px 18px #765d6918}
+.bunny-dialog:after{background:#fff;border-color:#e4b4c8}
+.quote-translation{background:#fff9fc;border-color:#efd5e1;color:#806b79}
+#potionButton{background:#fff3f8;border-color:#e7bfd0;color:#95677b}
+.bunny-companion:before{background:#fff;color:#e0b5c7}
+.bunny-heading{border-bottom-color:#f1dce5}
+.bunny-heading .banner-title,.bunny-name,.quote-author{color:#bd7896}
+.bunny-stage small,.chat-label{color:#aa8295}
+@media(prefers-reduced-motion:reduce){.bunny-character{animation:none}}
+
 </style></head><body><main><aside class="bunny-float" aria-label="크림互動夥伴">
   <div class="bunny-dialog" id="bunnyDialog" hidden>
     <button class="dialog-close" id="bunnyClose" type="button" aria-label="關閉對話">×</button>
